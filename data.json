@@ -1,20 +1,24 @@
 <?php header('Content-type: text/html; charset=utf-8'); ?><!DOCTYPE HTML><html lang ="pl"> <head><meta charset="utf-8"/> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/></head><body><table>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 10:00</td></tr>
-<tr><td>Vitality Astralis</td></tr>
+<tr><td>December 4 07:30</td></tr>
+<tr><td>Vitality NAVI</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 12:30</td></tr>
-<tr><td>FURIA FURIA</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
+<tr><td>December 4 12:30</td></tr>
+<tr><td>FURIA 1win</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 10:00</td></tr>
-<tr><td>Falcons 1win</td></tr>
+<tr><td>December 4 05:00</td></tr>
+<tr><td>MOUZ Nemiga</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 4 07:30</td></tr>
+<tr><td>Falcons NIP</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 24 17:50</td></tr>
+<tr><td>2 : 0 Astralis</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 24 17:50</td></tr>
@@ -28,9 +32,9 @@
 <tr><td>July 24 17:50</td></tr>
 <tr><td>1 : 2 FURIA</td></tr>
 
-<tr><td>BLAST Rivals</td></tr>
-<tr><td>July 24 17:50</td></tr>
-<tr><td>2 : 0 Falcons</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 24 20:00</td></tr>
+<tr><td>2 : 1 NAVI</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 24 20:00</td></tr>
@@ -43,10 +47,6 @@
 <tr><td>BLAST Rivals</td></tr>
 <tr><td>July 24 20:00</td></tr>
 <tr><td>2 : 0 Falcons</td></tr>
-
-<tr><td>BLAST Rivals</td></tr>
-<tr><td>July 24 20:00</td></tr>
-<tr><td>2 : 1 Vitality</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 17:25</td></tr>
@@ -66,6 +66,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 17:30</td></tr>
+<tr><td>0 : 2 1win</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 22 17:30</td></tr>
 <tr><td>2 : 1 100$Thieves</td></tr>
 
 <tr><td>BLAST Rivals</td></tr>
@@ -76,41 +80,37 @@
 <tr><td>July 22 17:30</td></tr>
 <tr><td>2 : 1 G2</td></tr>
 
-<tr><td>BLAST Rivals</td></tr>
-<tr><td>July 22 17:30</td></tr>
-<tr><td>2 : 0 Legacy</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 4 10:00</td></tr>
+<tr><td>Spirit FUT</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 4 07:30</td></tr>
+<tr><td>Vitality NAVI</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 12:30</td></tr>
-<tr><td>NAVI FURIA</td></tr>
+<tr><td>December 4 10:00</td></tr>
+<tr><td>BB Astralis</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 4 10:00</td></tr>
+<tr><td>Spirit FUT</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 4 12:30</td></tr>
+<tr><td>Aurora 100$Thieves</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 10:00</td></tr>
-<tr><td>Astralis Vitality</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 12:30</td></tr>
-<tr><td>Aurora NIP</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
+<tr><td>December 4 05:00</td></tr>
+<tr><td>Legacy G2</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -121,16 +121,16 @@
 <tr><td>paiN RED$Canids$Academy</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 07:30</td></tr>
-<tr><td>Legacy BB</td></tr>
+<tr><td>December 4 05:00</td></tr>
+<tr><td>Legacy G2</td></tr>
 
-<tr><td>ROG JOURNEY Winter</td></tr>
-<tr><td>December 3 12:00</td></tr>
-<tr><td>GL SAW</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 07:30</td></tr>
-<tr><td>BB Legacy</td></tr>
+<tr><td>December 4 10:00</td></tr>
+<tr><td>BB Astralis</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -152,13 +152,13 @@
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 
-<tr><td>ROG JOURNEY Winter</td></tr>
-<tr><td>December 3 12:00</td></tr>
-<tr><td>BIG Eyeballers</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 3 12:30</td></tr>
-<tr><td>Aurora NIP</td></tr>
+<tr><td>December 4 07:30</td></tr>
+<tr><td>Falcons NIP</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -180,9 +180,9 @@
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
 
-<tr><td>ROG JOURNEY Winter</td></tr>
-<tr><td>December 3 12:00</td></tr>
-<tr><td>Eyeballers BIG</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -202,6 +202,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 20 19:00</td></tr>
+<tr><td>1 : 2 FURIA</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>June 20 19:00</td></tr>
 <tr><td>2 : 0 Legacy</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
@@ -211,10 +215,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 20 19:00</td></tr>
 <tr><td>1 : 2 NIP</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>June 20 19:00</td></tr>
-<tr><td>13 : 2 Liquid</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -234,6 +234,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>August 1 18:00</td></tr>
+<tr><td>0 : 2 Vitality</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>August 1 18:00</td></tr>
 <tr><td>0 : 2 Spirit</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
@@ -243,10 +247,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>August 1 18:00</td></tr>
 <tr><td>0 : 2 FUT</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>August 1 18:00</td></tr>
-<tr><td>13 : 11 NAVI</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -330,6 +330,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 14 21:00</td></tr>
+<tr><td>2 : 1 BB</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>June 14 21:00</td></tr>
 <tr><td>0 : 2 NAVI</td></tr>
 
 <tr><td>BLAST Rivals</td></tr>
@@ -340,25 +344,25 @@
 <tr><td>June 14 21:00</td></tr>
 <tr><td>0 : 2 FURIA</td></tr>
 
-<tr><td>IEM Beijing</td></tr>
-<tr><td>June 14 21:00</td></tr>
-<tr><td>1 : 2 B8</td></tr>
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 23 17:00</td></tr>
+<tr><td>0 : 2 SAW</td></tr>
+
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 23 17:00</td></tr>
+<tr><td>1 : 2 BIG</td></tr>
+
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 23 17:00</td></tr>
+<tr><td>2 : 0 SAW</td></tr>
 
 <tr><td>Stake Ranked</td></tr>
 <tr><td>July 23 17:00</td></tr>
 <tr><td>1 : 2 BIG</td></tr>
 
-<tr><td>Stake Ranked</td></tr>
-<tr><td>July 23 17:00</td></tr>
-<tr><td>2 : 1 Inner$Circle</td></tr>
-
-<tr><td>Stake Ranked</td></tr>
-<tr><td>July 23 17:00</td></tr>
-<tr><td>2 : 1 UNiTY</td></tr>
-
-<tr><td>Stake Ranked</td></tr>
-<tr><td>July 23 17:00</td></tr>
-<tr><td>1 : 2 Luminosity</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 10 15:00</td></tr>
+<tr><td>1 : 2 Legacy</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 10 15:00</td></tr>
@@ -371,10 +375,6 @@
 <tr><td>IEM Beijing</td></tr>
 <tr><td>July 10 15:00</td></tr>
 <tr><td>0 : 2 MOUZ</td></tr>
-
-<tr><td>IEM Beijing</td></tr>
-<tr><td>July 10 15:00</td></tr>
-<tr><td>2 : 1 FURIA</td></tr>
 
 <tr><td>ROG JOURNEY Winter</td></tr>
 <tr><td>July 26 14:15</td></tr>
@@ -440,6 +440,14 @@
 <tr><td>July 25 12:00</td></tr>
 <tr><td>9 : 13 Wildcard</td></tr>
 
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 10 12:00</td></tr>
+<tr><td>2 : 1 GL</td></tr>
+
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 10 12:00</td></tr>
+<tr><td>2 : 0 Eyeballers</td></tr>
+
 <tr><td>Stake Ranked</td></tr>
 <tr><td>July 10 12:00</td></tr>
 <tr><td>1 : 2 Luminosity</td></tr>
@@ -448,13 +456,9 @@
 <tr><td>July 10 12:00</td></tr>
 <tr><td>2 : 1 GL</td></tr>
 
-<tr><td>Stake Ranked</td></tr>
-<tr><td>July 10 12:00</td></tr>
-<tr><td>2 : 1 NIP</td></tr>
-
-<tr><td>Stake Ranked</td></tr>
-<tr><td>July 10 12:00</td></tr>
-<tr><td>2 : 0 Betclic</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 26 20:35</td></tr>
+<tr><td>2 : 1 Aurora</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 26 20:35</td></tr>
@@ -467,10 +471,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 26 20:35</td></tr>
 <tr><td>13 : 10 MIBR</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>July 26 20:35</td></tr>
-<tr><td>10 : 13 G2</td></tr>
 
 <tr><td>ROG JOURNEY Winter</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -543,6 +543,14 @@
 <tr><td>July 21 00:00</td></tr>
 <tr><td>1 : 2 Envy</td></tr>
 
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 22 12:00</td></tr>
+<tr><td>1 : 2 SAW</td></tr>
+
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 22 12:00</td></tr>
+<tr><td>0 : 2 BIG</td></tr>
+
 <tr><td>PGL Bucharest Q</td></tr>
 <tr><td>July 22 12:00</td></tr>
 <tr><td>1 : 2 Nemesis</td></tr>
@@ -551,14 +559,9 @@
 <tr><td>July 22 12:00</td></tr>
 <tr><td>2 : 1 GL</td></tr>
 
-<tr><td>PGL Bucharest Q</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 12:00</td></tr>
-<tr><td>0 : 2 B?BL</td></tr>
-
-<tr><td>1win Private Club</td></tr>
-<tr><td>July 22 12:00</td></tr>
-<tr><td>0 : 2 K27</td></tr>
-
+<tr><td>1 : 2 NIP</td></tr>
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 12:00</td></tr>
 <tr><td>0 : 2 1win</td></tr>
@@ -568,9 +571,6 @@
 <tr><td>IEM Beijing</td></tr>
 <tr><td>July 22 12:00</td></tr>
 <tr><td>2 : 1 G2</td></tr>
-<tr><td>IEM Beijing</td></tr>
-<tr><td>July 22 12:00</td></tr>
-<tr><td>0 : 2 Liquid</td></tr>
 
 <tr><td>NODWIN Clutch</td></tr>
 <tr><td>June 14 00:00</td></tr>
