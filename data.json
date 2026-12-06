@@ -1,16 +1,16 @@
 <?php header('Content-type: text/html; charset=utf-8'); ?><!DOCTYPE HTML><html lang ="pl"> <head><meta charset="utf-8"/> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/></head><body><table>
 
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 11 10:00</td></tr>
+<tr><td>Vitality 1win</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 12:00</td></tr>
-<tr><td>Spirit MOUZ</td></tr>
+<tr><td>December 11 13:00</td></tr>
+<tr><td>Spirit FURIA</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -50,6 +50,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 17:25</td></tr>
+<tr><td>1 : 2 Spirit</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 25 17:25</td></tr>
 <tr><td>1 : 2 1win</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
@@ -59,10 +63,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 17:25</td></tr>
 <tr><td>2 : 1 100$Thieves</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>July 25 17:25</td></tr>
-<tr><td>0 : 2 FUT</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 17:30</td></tr>
@@ -81,16 +81,12 @@
 <tr><td>2 : 1 100$Thieves</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 12:00</td></tr>
-<tr><td>Spirit MOUZ</td></tr>
+<tr><td>December 11 13:00</td></tr>
+<tr><td>Spirit FURIA</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 09:30</td></tr>
-<tr><td>NAVI Aurora</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
+<tr><td>December 10 13:00</td></tr>
+<tr><td>NAVI FUT</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -101,8 +97,72 @@
 <tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 09:30</td></tr>
-<tr><td>NAVI Aurora</td></tr>
+<tr><td>December 10 13:00</td></tr>
+<tr><td>NAVI FUT</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 10 10:00</td></tr>
+<tr><td>NIP G2</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>ESL Challenger</td></tr>
+<tr><td>December 6 23:00</td></tr>
+<tr><td>paiN Turma$do$Pagode</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>December 10 10:00</td></tr>
+<tr><td>NIP G2</td></tr>
+
+<tr><td>ESL Challenger</td></tr>
+<tr><td>December 7 15:00</td></tr>
+<tr><td>Betclic NT</td></tr>
 
 <tr><td>Waiting</td></tr>
 <tr><td>Waiting</td></tr>
@@ -117,72 +177,16 @@
 <tr><td>Waiting</td></tr>
 
 <tr><td>ESL Challenger</td></tr>
-<tr><td>December 6 23:00</td></tr>
-<tr><td>paiN Turma$do$Pagode</td></tr>
+<tr><td>December 7 15:00</td></tr>
+<tr><td>Alliance Lazer$Cats</td></tr>
+
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
+<tr><td>Waiting</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 07:00</td></tr>
-<tr><td>Legacy NIP</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>ROG JOURNEY Winter</td></tr>
-<tr><td>December 5 19:00</td></tr>
-<tr><td>BIG SAW</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>December 6 07:00</td></tr>
-<tr><td>Legacy NIP</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
-<tr><td>Waiting</td></tr>
+<tr><td>July 25 18:00</td></tr>
+<tr><td>2 : 1 MOUZ</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -197,8 +201,8 @@
 <tr><td>2 : 0 Nemiga</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
-<tr><td>July 25 18:00</td></tr>
-<tr><td>2 : 0 Astralis</td></tr>
+<tr><td>June 20 19:00</td></tr>
+<tr><td>2 : 0 Aurora</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 20 19:00</td></tr>
@@ -211,10 +215,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 20 19:00</td></tr>
 <tr><td>1 : 2 FURIA</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>June 20 19:00</td></tr>
-<tr><td>2 : 0 Legacy</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -330,6 +330,10 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 14 21:00</td></tr>
+<tr><td>1 : 2 NIP</td></tr>
+
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>June 14 21:00</td></tr>
 <tr><td>2 : 0 Nemiga</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
@@ -339,10 +343,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>June 14 21:00</td></tr>
 <tr><td>2 : 1 BB</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>June 14 21:00</td></tr>
-<tr><td>0 : 2 NAVI</td></tr>
 
 <tr><td>ROG JOURNEY Winter</td></tr>
 <tr><td>July 23 17:00</td></tr>
@@ -442,6 +442,10 @@
 
 <tr><td>ROG JOURNEY Winter</td></tr>
 <tr><td>July 10 12:00</td></tr>
+<tr><td>2 : 1 SAW</td></tr>
+
+<tr><td>ROG JOURNEY Winter</td></tr>
+<tr><td>July 10 12:00</td></tr>
 <tr><td>2 : 0 fnatic</td></tr>
 
 <tr><td>ROG JOURNEY Winter</td></tr>
@@ -452,9 +456,9 @@
 <tr><td>July 10 12:00</td></tr>
 <tr><td>2 : 1 GL</td></tr>
 
-<tr><td>ROG JOURNEY Winter</td></tr>
-<tr><td>July 10 12:00</td></tr>
-<tr><td>2 : 0 Eyeballers</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 26 20:35</td></tr>
+<tr><td>2 : 1 Legacy</td></tr>
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 26 20:35</td></tr>
@@ -467,10 +471,6 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 26 20:35</td></tr>
 <tr><td>2 : 1 Aurora</td></tr>
-
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>July 26 20:35</td></tr>
-<tr><td>0 : 2 FURIA</td></tr>
 
 <tr><td>ROG JOURNEY Winter</td></tr>
 <tr><td>July 25 18:00</td></tr>
@@ -561,6 +561,9 @@
 
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 12:00</td></tr>
+<tr><td>0 : 2 NAVI</td></tr>
+<tr><td>PGL Major Singapore</td></tr>
+<tr><td>July 22 12:00</td></tr>
 <tr><td>2 : 1 Falcons</td></tr>
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 12:00</td></tr>
@@ -568,21 +571,18 @@
 <tr><td>PGL Major Singapore</td></tr>
 <tr><td>July 22 12:00</td></tr>
 <tr><td>1 : 2 NIP</td></tr>
-<tr><td>PGL Major Singapore</td></tr>
-<tr><td>July 22 12:00</td></tr>
-<tr><td>0 : 2 1win</td></tr>
 
+<tr><td>CCT</td></tr>
+<tr><td>June 14 00:00</td></tr>
+<tr><td>2 : 0 Hype$Tech</td></tr>
+<tr><td>CCT</td></tr>
+<tr><td>June 14 00:00</td></tr>
+<tr><td>2 : 0 DONSTU</td></tr>
+<tr><td>CCT</td></tr>
+<tr><td>June 14 00:00</td></tr>
+<tr><td>2 : 0 MAYBE</td></tr>
 <tr><td>NODWIN Clutch</td></tr>
 <tr><td>June 14 00:00</td></tr>
 <tr><td>1 : 2 Betclic</td></tr>
-<tr><td>NODWIN Clutch</td></tr>
-<tr><td>June 14 00:00</td></tr>
-<tr><td>2 : 1 33</td></tr>
-<tr><td>NODWIN Clutch</td></tr>
-<tr><td>June 14 00:00</td></tr>
-<tr><td>2 : 0 WBT</td></tr>
-<tr><td>Tipsport RUSH Brno</td></tr>
-<tr><td>June 14 00:00</td></tr>
-<tr><td>1 : 2 Metizport</td></tr>
 
 </table></body></html>
