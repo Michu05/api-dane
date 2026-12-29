@@ -1,7 +1,7 @@
 <?php header('Content-type: text/html; charset=utf-8'); ?><!DOCTYPE HTML><html lang ="pl"> <head><meta charset="utf-8"/> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/></head><body><table>
 
 <tr>Koszykówka</tr>
-<tr>Bydgoszcz W_ Gorzow W_</tr> 
+<tr>Basket 25 Bydgoszcz W_ Gorzow W_</tr> 
 <tr>02.01 19:00</tr> 
 
 <tr>TaurunLiga</tr>
