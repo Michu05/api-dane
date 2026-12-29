@@ -1,8 +1,8 @@
 <?php header('Content-type: text/html; charset=utf-8'); ?><!DOCTYPE HTML><html lang ="pl"> <head><meta charset="utf-8"/> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/></head><body><table>
 
 <tr>Koszykówka</tr>
-<tr>Gorzow W_ Wisla Krakow W_</tr> 
-<tr>29.12 18:00</tr> 
+<tr>Bydgoszcz W_ Gorzow W_</tr> 
+<tr>02.01 19:00</tr> 
 
 <tr>TaurunLiga</tr>
 <tr>Cuprum ChKS Chelm</tr> 
@@ -16,7 +16,7 @@
 <tr>Aurum Gorzów H_ Zamość</tr> 
 <tr>06.02 18:00</tr> 
 
-<tr>10 Indykpol AZS Olsztyn</tr> <tr>13 4 9 22:28 14 </tr> <tr>11 Norwid Częstochowa</tr> <tr>13 4 9 17:33 11 </tr> <tr>12 ChKS Chełm</tr> <tr>13 4 9 19:35 10 </tr> <tr>13 Stilon Gorzów</tr> <tr>13 3 10 16:36 8 </tr> <tr>14 Jastrzębie Barkom</tr> <tr>13 2 11 15:35 8 </tr> <tr>Norwid Czestochowa Cuprum</tr> <tr>3:1 (25:19, 25:22, 21:25, 25:21)</tr><tr>1 1KS Ślęza Wrocław</tr> <tr>25 14 11 - 3 5</tr> <tr>2 PGE Wisła Kraków</tr> <tr>24 14 10 - 4 7</tr> <tr>3 Lotto AZS UMCS Lublin</tr> <tr>24 14 10 - 4 7</tr> <tr>4 AZS Politechnika Poznań</tr> <tr>23 13 10 - 3 6</tr> <tr>5 AJP Gorzów Wlkp.</tr> <tr>23 13 10 - 3 6</tr> <tr>Gorzow W_ Widzew Lodz W_</tr> <tr> 98:78 </tr> <tr>14 Stilon Gorzów</tr> <tr>18 19 4 6 9 26:32</tr> <tr>15 Carina Gubin</tr> <tr>18 19 4 6 9 17:31</tr> <tr>16 Warta Gorzów</tr> <tr>17 19 3 8 8 14:33</tr> <tr>17 Polonia Nysa</tr> <tr>14 18 3 5 10 19:37</tr> <tr>18 Raków II Częstochowa</tr> <tr>13 18 3 4 11 20:35</tr> <tr>Carina Gubin Warta Gorzów</tr> <tr>1:1 (0:1, 1:0)</tr><tr>1. MKS Zagłębie Lubin</tr> <tr>13 11 2 32</tr> <tr>2. AZS AGH Kraków</tr> <tr>14 10 4 30</tr> <tr>3. Pogoń Szczecin</tr> <tr>13 8 5 27</tr> <tr>4. Aurum Gorzów</tr> <tr>13 9 4 27</tr> <tr>5. Jurand Ciechanów</tr> <tr>14 7 7 22</tr> <tr>Katy Wroclawskie Aurum Gorzów H_</tr> <tr>33:35 (18:17, 15:18)</tr> <tr>5 Bayersystem GKM Grudziądz</tr> <tr>14 2 17 7 1 6 +11</tr> <tr>6 Gezet Stal Gorzów</tr> <tr>14 3 16 6 1 7 +13</tr> <tr>7 Falubaz Zielona Góra</tr> <tr>14 1 11 5 0 9 -100</tr> <tr>8 Włókniarz Częstochowa</tr> <tr>14 0 0 0 0 14 -270</tr> <tr></tr> <tr></tr> <tr>14 Stilon Gorzów</tr> <tr>18 19 4 6 9 26:32</tr> <tr>15 Carina Gubin</tr> <tr>18 19 4 6 9 17:31</tr> <tr>16 Warta Gorzów</tr> <tr>17 19 3 8 8 14:33</tr> <tr>17 Polonia Nysa</tr> <tr>14 18 3 5 10 19:37</tr> <tr>18 Raków II Częstochowa</tr> <tr>13 18 3 4 11 20:35</tr> <tr>Stilon Gorzów Sparta Katowice</tr> <tr>1:2 (1:0, 0:2)</tr> 
+<tr>10 Indykpol AZS Olsztyn</tr> <tr>13 4 9 22:28 14 </tr> <tr>11 Norwid Częstochowa</tr> <tr>13 4 9 17:33 11 </tr> <tr>12 ChKS Chełm</tr> <tr>13 4 9 19:35 10 </tr> <tr>13 Stilon Gorzów</tr> <tr>13 3 10 16:36 8 </tr> <tr>14 Jastrzębie Barkom</tr> <tr>13 2 11 15:35 8 </tr> <tr>Norwid Czestochowa Cuprum</tr> <tr>3:1 (25:19, 25:22, 21:25, 25:21)</tr><tr>1 1KS Ślęza Wrocław</tr> <tr>27 15 12 - 3 6</tr> <tr>2 Lotto AZS UMCS Lublin</tr> <tr>26 15 11 - 4 7</tr> <tr>3 AJP Gorzów Wlkp.</tr> <tr>25 14 11 - 3 7</tr> <tr>4 PGE Wisła Kraków</tr> <tr>25 15 10 - 5 7</tr> <tr>5 AZS Politechnika Poznań</tr> <tr>24 14 10 - 4 6</tr> <tr>Gorzow W_ Wisla Krakow W_</tr> <tr> 85:65 </tr><tr>14 Stilon Gorzów</tr> <tr>18 19 4 6 9 26:32</tr> <tr>15 Carina Gubin</tr> <tr>18 19 4 6 9 17:31</tr> <tr>16 Warta Gorzów</tr> <tr>17 19 3 8 8 14:33</tr> <tr>17 Polonia Nysa</tr> <tr>14 18 3 5 10 19:37</tr> <tr>18 Raków II Częstochowa</tr> <tr>13 18 3 4 11 20:35</tr> <tr>Carina Gubin Warta Gorzów</tr> <tr>1:1 (0:1, 1:0)</tr><tr>1. MKS Zagłębie Lubin</tr> <tr>13 11 2 32</tr> <tr>2. AZS AGH Kraków</tr> <tr>14 10 4 30</tr> <tr>3. Pogoń Szczecin</tr> <tr>13 8 5 27</tr> <tr>4. Aurum Gorzów</tr> <tr>13 9 4 27</tr> <tr>5. Jurand Ciechanów</tr> <tr>14 7 7 22</tr> <tr>Katy Wroclawskie Aurum Gorzów H_</tr> <tr>33:35 (18:17, 15:18)</tr> <tr>5 Bayersystem GKM Grudziądz</tr> <tr>14 2 17 7 1 6 +11</tr> <tr>6 Gezet Stal Gorzów</tr> <tr>14 3 16 6 1 7 +13</tr> <tr>7 Falubaz Zielona Góra</tr> <tr>14 1 11 5 0 9 -100</tr> <tr>8 Włókniarz Częstochowa</tr> <tr>14 0 0 0 0 14 -270</tr> <tr></tr> <tr></tr> <tr>14 Stilon Gorzów</tr> <tr>18 19 4 6 9 26:32</tr> <tr>15 Carina Gubin</tr> <tr>18 19 4 6 9 17:31</tr> <tr>16 Warta Gorzów</tr> <tr>17 19 3 8 8 14:33</tr> <tr>17 Polonia Nysa</tr> <tr>14 18 3 5 10 19:37</tr> <tr>18 Raków II Częstochowa</tr> <tr>13 18 3 4 11 20:35</tr> <tr>Stilon Gorzów Sparta Katowice</tr> <tr>1:2 (1:0, 0:2)</tr> 
 
 <tr>Piłkarska 3 liga</tr>
 <tr>Nysa Stilon Gorzów</tr> 
@@ -26,11 +26,11 @@
 <tr>Warta Gorzów Sulow</tr> 
 <tr>27.02 18:00</tr> 
 
-<tr>https://www.facebook.com/StilonGorzowSiatkowka/posts/pfbid02g6fESXH4qdpCMbb7Uh1JoCf4a7kzs15ASFQLCwrNpUm8a4eqJ1FipYpsjMsTmW62l</tr> 
-<tr>https://www.facebook.com/azsajpgorzow/posts/pfbid0zshoEkPoyQaxhJ2jZabRveYcL2Ye6Xbw2TFmw4bijHybu1jzrVRS3DWY5u3NJsLCl</tr> 
-<tr>https://www.facebook.com/wartagorzow/posts/pfbid035FQ2b671JgjJYU93QZ5TBhYfrbS9HbvzU3hckb5FQpJ8qsTLrQq7erJbof5Ax46gl</tr> 
-<tr>https://www.facebook.com/akademiapilkirecznejaurum/posts/pfbid02TNwobW3Thjqzd92iMXfcSzUgHc3o9yZnSpfEBvStsu3LxHnuZaRCJgvUtV91XS15l</tr> 
-<tr>https://www.facebook.com/StalGorzow1947/posts/pfbid027pUH2BrdoL4mng2N7hkN8t8BWyXVNTbVCdEdWP6VKSApBs43Ki8QAcjv2Qu2ZnMxl</tr> 
+<tr>https://www.facebook.com/StilonGorzowSiatkowka/posts/pfbid0cZ23XMehzRZXSRZRBKWXBNApk1RjfAHfMnYZFpV8SeyFwuYHzhFPBJVPrk98VThTl</tr> 
+<tr>https://www.facebook.com/ArenaGorzow/posts/pfbid0jYxDQfzzjvDwdpmcV9jAx32d6emHJpk1TWDTvXSk2naawHRsh4CDtiUM9EUvhvKWl</tr> 
+<tr>https://www.facebook.com/wartagorzow/posts/pfbid0wiEPZW5Y9pv58HyoTDEaewEkAUVm4AEFbEYA9bQhQssEVr59PSzesDxstFSKyFPWl</tr> 
+<tr>https://www.facebook.com/StalGorzow47/posts/pfbid02CPk3HhkJeh41DJYmtrCJAocFbK6WFhBeRxxT8851u4GpAG1a14XeCAPZa83CgJxfl</tr> 
+<tr>https://www.facebook.com/StalGorzow1947/posts/pfbid02RNCap5sV7mz4rmkAxpS2SGZsdUj75ZVGcuo2XtpmnUZuoSp9WefS4fxgtkDSoBQcl</tr> 
 <tr>https://www.facebook.com/StilonGorzow/posts/1688748639948936:1180403834378640</tr> 
 
 </table></body></html>
